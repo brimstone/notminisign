@@ -5,7 +5,7 @@ go 1.27.0
 require (
 	github.com/btcsuite/btcutil v0.0.0-20180706230648-ab6388e0c60a
 	github.com/spf13/cobra v0.0.5
-	golang.org/x/crypto v0.52.0
+	golang.org/x/crypto v0.62.0
 )
 
 require (
